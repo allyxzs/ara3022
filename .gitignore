@@ -1,0 +1,19 @@
+# ARA 3022 · Imaginary Cartographer — local-first, nothing personal is committed
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+!.env.example
+coverage/
+dist/
+build/
+.cache/
+*.tmp
+*.swp
+.idea/
+.vscode/
+# Atlas exports stay on the device unless shared on purpose
+exports/
+*.local.json
